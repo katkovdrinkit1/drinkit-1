@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:20:23.325Z",
+ "updatedAt": "2026-12-06T08:03:21.754Z",
  "units": {
   "1148": {
    "name": "Москва 1-1",
@@ -12307,6 +12307,178 @@
     "revenue": 99862,
     "orders": 199,
     "avgCheck": 501.82
+   },
+   "139995": {
+    "revenue": 0,
+    "orders": 0,
+    "avgCheck": 0
+   },
+   "140010": {
+    "revenue": 0,
+    "orders": 0,
+    "avgCheck": 0
+   }
+  },
+  "2026-12-05": {
+   "1148": {
+    "revenue": 80094,
+    "orders": 158,
+    "avgCheck": 506.92
+   },
+   "139614": {
+    "revenue": 85840,
+    "orders": 159,
+    "avgCheck": 539.87
+   },
+   "139615": {
+    "revenue": 72216,
+    "orders": 142,
+    "avgCheck": 508.56
+   },
+   "139641": {
+    "revenue": 110216,
+    "orders": 231,
+    "avgCheck": 477.13
+   },
+   "139642": {
+    "revenue": 25322,
+    "orders": 53,
+    "avgCheck": 477.77
+   },
+   "139643": {
+    "revenue": 252320,
+    "orders": 539,
+    "avgCheck": 468.13
+   },
+   "139644": {
+    "revenue": 133353,
+    "orders": 254,
+    "avgCheck": 525.01
+   },
+   "139645": {
+    "revenue": 188734,
+    "orders": 356,
+    "avgCheck": 530.15
+   },
+   "139646": {
+    "revenue": 191754,
+    "orders": 385,
+    "avgCheck": 498.06
+   },
+   "139692": {
+    "revenue": 111366,
+    "orders": 227,
+    "avgCheck": 490.6
+   },
+   "139693": {
+    "revenue": 131530,
+    "orders": 267,
+    "avgCheck": 492.62
+   },
+   "139694": {
+    "revenue": 24281,
+    "orders": 53,
+    "avgCheck": 458.13
+   },
+   "139695": {
+    "revenue": 143162,
+    "orders": 259,
+    "avgCheck": 552.75
+   },
+   "139696": {
+    "revenue": 165676,
+    "orders": 354,
+    "avgCheck": 468.01
+   },
+   "139703": {
+    "revenue": 0,
+    "orders": 0,
+    "avgCheck": 0
+   },
+   "139744": {
+    "revenue": 206239,
+    "orders": 449,
+    "avgCheck": 459.33
+   },
+   "139745": {
+    "revenue": 225332,
+    "orders": 472,
+    "avgCheck": 477.4
+   },
+   "139767": {
+    "revenue": 0,
+    "orders": 0,
+    "avgCheck": 0
+   },
+   "139777": {
+    "revenue": 134497,
+    "orders": 247,
+    "avgCheck": 544.52
+   },
+   "139778": {
+    "revenue": 26934,
+    "orders": 50,
+    "avgCheck": 538.68
+   },
+   "139779": {
+    "revenue": 95074,
+    "orders": 202,
+    "avgCheck": 470.66
+   },
+   "139843": {
+    "revenue": 144243,
+    "orders": 298,
+    "avgCheck": 484.04
+   },
+   "139844": {
+    "revenue": 125482,
+    "orders": 242,
+    "avgCheck": 518.52
+   },
+   "139845": {
+    "revenue": 76861,
+    "orders": 144,
+    "avgCheck": 533.76
+   },
+   "139902": {
+    "revenue": 113852,
+    "orders": 207,
+    "avgCheck": 550.01
+   },
+   "139903": {
+    "revenue": 79388,
+    "orders": 158,
+    "avgCheck": 502.46
+   },
+   "139904": {
+    "revenue": 99443,
+    "orders": 190,
+    "avgCheck": 523.38
+   },
+   "139905": {
+    "revenue": 226240,
+    "orders": 463,
+    "avgCheck": 488.64
+   },
+   "139915": {
+    "revenue": 0,
+    "orders": 0,
+    "avgCheck": 0
+   },
+   "139953": {
+    "revenue": 9,
+    "orders": 9,
+    "avgCheck": 1
+   },
+   "139954": {
+    "revenue": 120587,
+    "orders": 263,
+    "avgCheck": 458.51
+   },
+   "139955": {
+    "revenue": 130700,
+    "orders": 235,
+    "avgCheck": 556.17
    },
    "139995": {
     "revenue": 0,
